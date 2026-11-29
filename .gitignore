@@ -1,0 +1,10 @@
+    # Directorios locales de Terraform
+.terraform/
+
+# Archivos de estado (contienen información sensible de la infraestructura)
+*.tfstate
+*.tfstate.backup
+
+# Archivos de bloqueo o variables sensibles locales
+*.tfvars
+crash.log
