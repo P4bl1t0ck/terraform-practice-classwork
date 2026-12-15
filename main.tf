@@ -13,8 +13,8 @@ terraform {
 # 2. Proveedor (Provider)
 provider "azurerm" {
   features {}
-  # Nota: Al usar 'az login' en la terminal, Terraform detecta automáticamente tu suscripción activa.
-  # Si necesitas forzar una específica, usa la variable de entorno ARM_SUBSCRIPTION_ID para no exponerla aquí.
+  # azurerm 4.x exige el ID de suscripción. Se pasa por variable (-var="subscription_id=...") para no exponerlo en el repo.
+  subscription_id = var.subscription_id
 }
 
 # 3. Grupo de Recursos
